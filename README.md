@@ -10,7 +10,7 @@ Portafolio técnico orientado a evidenciar experiencia en **despliegue en produc
 
 ## Sobre mí
 
-Ingeniero de software con trayectoria en el desarrollo de soluciones web en producción, sistemas de clasificación basados en **programación genética (GA)** y plataformas omnicanal con **chatbots de ventas** respaldados por LLMs. Mi enfoque combina ingeniería de software rigurosa, **data wrangling** sobre estructuras JSON/SQL y **prompt engineering** para mantener respuestas deterministas en contextos de negocio.
+Ingeniero en electronica y estudiante de maestria en ciencia de datos en CENIDET con trayectoria en el desarrollo de soluciones web en producción, sistemas de clasificación basados en **programación genética (GA)** y plataformas omnicanal con **chatbots de ventas** respaldados por LLMs. Mi enfoque combina ingeniería de software rigurosa, **data wrangling** sobre estructuras JSON/SQL y **prompt engineering** para mantener respuestas deterministas en contextos de negocio.
 
 **Convocatoria:** Programa de Formación en IA (CPFIA)
 
