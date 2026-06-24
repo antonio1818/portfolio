@@ -360,9 +360,9 @@ Este repositorio es un **portafolio documental** para convocatorias técnicas (C
 <!-- Personalizar -->
 | Canal | Detalle |
 |-------|---------|
-| GitHub | `[PENDIENTE: @tu-usuario]` |
-| LinkedIn | `[PENDIENTE: enlace]` |
-| Correo | `[PENDIENTE: correo profesional]` |
+| GitHub | `antonio1818` |
+| LinkedIn | `Pendiente` |
+| Correo | `aguilarpatricioantonio@gmail.com` |
 | Web | [tiisa.mx](https://tiisa.mx) |
 
 ---
